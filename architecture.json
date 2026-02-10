@@ -1,0 +1,77 @@
+{
+  "book_id": "romantic-english-lyric-poetry-colonial-aftermath",
+  "title": "The Alphabet of Fracture",
+  "tagline": "In the smoldering aftermath of empire, a civil servant's lyric poetry fails to contain the violent beauty of a land that refuses to be translated.",
+  "target_words": 65374,
+  "actual_words": 65374,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Failure of Language",
+    "The Haunting of Colonial Legacy",
+    "Exile and Displacement",
+    "The Violence of Beauty"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Verandah and the Furnace-Door",
+      "words": 5447
+    },
+    {
+      "ch": 2,
+      "title": "Where the River Grows Contemplative",
+      "words": 5447
+    },
+    {
+      "ch": 3,
+      "title": "A Secular Communion of Smoke",
+      "words": 5447
+    },
+    {
+      "ch": 4,
+      "title": "A Grove of Petrified Thought",
+      "words": 5447
+    },
+    {
+      "ch": 5,
+      "title": "The Alphabet of Fracture",
+      "words": 5447
+    },
+    {
+      "ch": 6,
+      "title": "The City That Hovers",
+      "words": 5447
+    },
+    {
+      "ch": 7,
+      "title": "Where the Map Ends",
+      "words": 5447
+    },
+    {
+      "ch": 8,
+      "title": "A Wound Stitched with Silver",
+      "words": 5447
+    },
+    {
+      "ch": 9,
+      "title": "The Tautened String",
+      "words": 5447
+    },
+    {
+      "ch": 10,
+      "title": "Architectural Death-Throes",
+      "words": 5447
+    },
+    {
+      "ch": 11,
+      "title": "A Geography of Chaos",
+      "words": 5447
+    },
+    {
+      "ch": 12,
+      "title": "A Cage of Exhausted Light",
+      "words": 5447
+    }
+  ]
+}
